@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>꽹꽹이 | 호걸단 HOGEOLDAN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body data-slug="kkwaengkkwaengi">
+
+<header class="cp-top dark">
+  <div class="cp-bar">
+    <div class="left">
+      <a class="logo" href="../../index.html" aria-label="호걸단 홈">호걸단<small>HOGEOLDAN</small></a>
+      <a class="back" href="../../index.html#characters">← 홈으로</a>
+    </div>
+    <button class="snd" id="snd" type="button" aria-pressed="false" aria-label="배경음 켜기/끄기">SOUND OFF</button>
+  </div>
+  <div class="cp-title">
+    <h1 class="cp-name" id="cp-name"></h1>
+    <p class="cp-en" id="cp-en"></p>
+  </div>
+</header>
+
+<main>
+  <section class="detail dark" id="detail" aria-label="캐릭터 소개">
+    <div class="detail-grid">
+      <div class="d-poster reveal"><img id="d-poster" alt=""></div>
+      <div class="d-text" id="profiles"></div>
+    </div>
+    <div class="cue" id="reader-cue"><div class="cue-content" aria-live="polite"><span>한 번 더 스크롤하면 웹툰으로 이동합니다.</span><span class="cue-arrow" aria-hidden="true">↓</span><a href="webtoon/index.html" id="reader-link">웹툰 바로 보기 →</a></div></div>
+  </section>
+</main>
+
+<script src="../../data/site.js"></script>
+<script src="../../js/character.js"></script>
+<script src="../../js/audio.js"></script>
+</body>
+</html>
